@@ -1,27 +1,5 @@
 {
   "nodes": {
-    "ciel": {
-      "inputs": {
-        "nix-eda": [
-          "librelane",
-          "nix-eda"
-        ]
-      },
-      "locked": {
-        "lastModified": 1789842360,
-        "narHash": "sha256-qJ14rnR9FJ4DXPIhnJfUbuZUjde6V8AOcoP16mKwXuA=",
-        "owner": "fossi-foundation",
-        "repo": "ciel",
-        "rev": "1d2526e67a062ac408166a51183222e281a7b9a3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "fossi-foundation",
-        "ref": "3.0.0",
-        "repo": "ciel",
-        "type": "github"
-      }
-    },
     "devshell": {
       "inputs": {
         "nixpkgs": [
@@ -31,11 +9,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1788342953,
-        "narHash": "sha256-EWkNM4JzBhZ/Yn1PG6lP4/QJuFAFeHYlY5gVxXu940Y=",
+        "lastModified": 1791918082,
+        "narHash": "sha256-oN9JrhRfHa7MUTdUq+11dHn7u0Z4WfEA4mhzBq0/zoQ=",
         "owner": "numtide",
         "repo": "devshell",
-        "rev": "a67c0f87b63bcbdbdcb56785bec0205a2e3d6026",
+        "rev": "9e29c63dde99a2d80c94b3d024c9768c01544558",
         "type": "github"
       },
       "original": {
@@ -62,17 +40,16 @@
     },
     "librelane": {
       "inputs": {
-        "ciel": "ciel",
         "devshell": "devshell",
         "flake-compat": "flake-compat",
         "nix-eda": "nix-eda"
       },
       "locked": {
-        "lastModified": 1791464709,
-        "narHash": "sha256-JbzLMbvtdHQeO2CaeGUBExD070rGbOedIxn85ck+QBY=",
+        "lastModified": 1796381622,
+        "narHash": "sha256-pPsK/iMxTffeZj2asIdPPjHoaQ1n7rP36OfwAKCYu5U=",
         "owner": "librelane",
         "repo": "librelane",
-        "rev": "c5b5099e55f4e3bed507f2e79441ecfd6432d65c",
+        "rev": "2120641bdcbb12ea915dffc84aa935402df02a27",
         "type": "github"
       },
       "original": {
@@ -87,16 +64,16 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1791256612,
-        "narHash": "sha256-KOSQsHtzZvAVqUklgVdgKloPoTZ5gns7BMxIpnyPi8E=",
+        "lastModified": 1795176084,
+        "narHash": "sha256-geJM8T3efY5Uza3GHq3YWrqPk5WNVDggDt3GaWLI2pI=",
         "owner": "fossi-foundation",
         "repo": "nix-eda",
-        "rev": "8a8e673d5327d1ceaf039c1e647f487148c7bd85",
+        "rev": "daa7016899028a984a82c62a15201dd4531b8823",
         "type": "github"
       },
       "original": {
         "owner": "fossi-foundation",
-        "ref": "7.11.0",
+        "ref": "7.21.0",
         "repo": "nix-eda",
         "type": "github"
       }
